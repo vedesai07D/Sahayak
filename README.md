@@ -364,11 +364,11 @@ Navigation · Lessons · Language switching · Settings · Audio / text-to-speec
 
 Built as a **Community Engagement Project (CEP)** at **PICT, Department of Computer Engineering**.
 
-| Name | Roll no. |
-|---|---|
-| Soham Sunil Bhosale | 21106 |
-| Vedant Hambirrao Desai | 21114 |
-| Rohit Balaji Gaikwad | 21120 |
+| Name |
+|---|
+| Vedant Desai |
+| Soham Bhosale |
+| Rohit Gaikwad |
 
 **Under the guidance of** Dr. A. M. Bagade, HOD  
 **Faculty mentor:** Prof. Rutuja Kulkarni
